@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tokyo FiveM - Belépés</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="auth-container">
+    <div class="card">
+      <h2 id="formTitle">Bejelentkezés</h2>
+
+      <!-- Login -->
+      <form id="loginForm" class="auth-form">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Jelszó" required>
+        <button type="submit" class="btn">Bejelentkezés</button>
+      </form>
+
+      <!-- Regisztráció -->
+      <form id="registerForm" class="auth-form hidden">
+        <input type="text" id="regUsername" placeholder="Felhasználónév" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="password" id="regPassword" placeholder="Jelszó" required>
+        <button type="submit" class="btn">Regisztráció</button>
+      </form>
+
+      <!-- Feedback (pipa) -->
+      <div id="feedback" class="feedback hidden">
+        <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+          <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+          <path class="checkmark__check" fill="none" d="M14 27l7 7 16-16"/>
+        </svg>
+        <p id="feedbackMsg"></p>
+      </div>
+
+      <p id="toggleText">
+        Nincs fiókod? <a href="#" id="toggleLink">Regisztrálj itt</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>
